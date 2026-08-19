@@ -108,4 +108,58 @@ spec survives. Our obligation is to track the spec, not the organization.
 Every game in the rpg.actor ecosystem shares the identity layer. None of them
 are doing this:
 
--
+- **Deck as identity, not loadout.** Your faction (Sufi Tariqah, Systems
+  Quartet, or others) is a worldview with mechanical consequences — not a
+  cosmetic skin or a stat modifier. It changes how matchmaking places you, how
+  you interact with Fog Mode's hidden information, and which chapter of the
+  story you're playing.
+- **Matchmaking across two axes.** Skill balance and faction composition are
+  both requirements. A table missing an Intelligence player (Diamonds) is
+  mechanically weaker in Fog Mode. A table of four Conquest players plays a
+  different — and poorer — game than a balanced one.
+- **Win condition as design statement.** The game ends when Rebirth (the
+  Queen-equivalent) loses control — not when Death (the King-equivalent) is
+  threatened. The strongest piece's agency is the stake, not the weakest
+  piece's safety. This is a deliberate inversion of standard chess's structure.
+- **A 4-player chapter, not a sequel.** The MOBA variant is a later chapter
+  in the same story — the "Walking the Path" progression (dice → cards → chess
+  → 4-player) — not a separate product. The same character carries through.
+
+---
+
+## What "Entering Other Worlds" Actually Means
+
+When a player authenticates with their DID:
+- We read their `actor.rpg.stats` record — only what Veiled Dominion needs
+- After a match, we write back only Veiled Dominion-specific stats via OAuth +
+  PKCE (explicit player consent, scoped to this record type)
+- Their data on every other game they play is untouched
+
+When the 4-player engine ships, a player's Duet history informs their faction
+placement and matchmaking weight automatically — no re-entry, no second account.
+
+When a future game in the rpg.actor ecosystem reads `actor.rpg.stats`, they
+will see a Veiled Dominion-trained player's history. We contribute to the
+ecosystem the same way we benefit from it.
+
+---
+
+## Privacy Model
+
+- **Permissioned writes only.** The OAuth + PKCE flow requires explicit player
+  authorization before any stat is written to their PDS.
+- **Scoped access.** Players grant access to a specific record type — not their
+  full PDS.
+- **No lock-in.** A player who stops playing Veiled Dominion keeps their
+  character. Their stats remain on their own server. We have no claim on them.
+
+---
+
+## Technical Reference
+
+- [[AT-Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
+- [[Player-Profile-Schema]] — Sealed Deck + stat matchmaking, Firestore schema, build order
+- [rpg.actor developer guide](https://rpg.actor/dev-guide)
+- [AT Protocol OAuth documentation](https://atproto.com/guides/oauth)
+- [atmosphere.games listing](https://atmosphere.games) — Veiled Dominion: Duet listed under Strategy
+- [lore.farm world](https://lore.farm/worlds/veileddominion.loptrlab.com) — canonical home for community lore and fan canon contributions
