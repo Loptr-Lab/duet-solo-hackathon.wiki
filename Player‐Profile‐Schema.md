@@ -11,6 +11,13 @@ Matchmaking for the 4-player engine reads both to balance skill *and* faction co
 
 ---
 
+## Design & Architecture
+
+- [[AT-Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
+- [[Player-Profile-Schema]] — Sealed Deck + stat matchmaking, Firestore schema, build order
+
+---
+
 ## Profile Model
 
 ```js
