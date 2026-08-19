@@ -1,11 +1,27 @@
-# Duet: Solo — contributor home
+# Loptr Lab — Duet Solo Hackathon Wiki
 
-Duet is a screen-reader-first chess variant with a Gemini AI agent (PIXIE), live remote play, and Bluesky match posting. Built by Loptr Lab.
+Veiled Dominion is an open-source asymmetric chess variant built on AT Protocol.
+Your character lives on your data server. We read what we need. We write back
+what you earned.
 
-**Play it now:** https://duet.loptrlab.com
+---
 
-## Pages in this wiki
-- [[How to run locally]] — get the app running on your machine
-- [[Architecture overview]] — how the files connect
-- [[Contributing]] — how to find and pick up tasks
-- [[Testing]] — how to run the alpha test suite
+## Start Here
+
+- [[Architecture-Overview]] — how the engine works end to end
+- [[How-to-run-locally]] — get Duet running on your machine
+- [[Contributing]] — contribution guidelines and branch rules
+
+---
+
+## Design & Architecture
+
+- [[Vision-and-Protocol-Architecture]] — why AT Protocol, what we depend on, what sets this project apart
+- [[AT-Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
+- [[Player-Profile-Schema]] — Sealed Deck + stat matchmaking, Firestore schema, build order
+
+---
+
+## Quality
+
+- [[Testing]] — test suite overview, how to run, what's covered
