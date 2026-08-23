@@ -1,4 +1,4 @@
-# Date Night Playtest Frame: "Dollar Tree Duet"
+# Dollar Tree Duet
 
 **Category:** Social Playtesting / Real-World Scenarios / Outings
 
