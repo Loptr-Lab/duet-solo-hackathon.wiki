@@ -4,6 +4,10 @@
 - [[How to run locally]] — get Duet running on your machine
 - [[Contributing]] — contribution guidelines and branch rules
 
+## Community & Playtesting
+
+- [[Playtest Date Night Ideas]] — low-key playtest formats for getting the game in front of real people
+
 ## Design & Architecture
 
 - [[Vision and Protocol Architecture]] — why AT Protocol, what we depend on, what sets this project apart
