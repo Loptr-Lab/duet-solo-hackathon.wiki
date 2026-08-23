@@ -6,10 +6,10 @@
 
 ## Design & Architecture
 
-- [[Vision-and-Protocol-Architecture]] — why AT Protocol, what we depend on, what sets this project apart
-- [[AT-Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
-- [[Player-Profile-Schema]] — Sealed Deck + stat matchmaking, Firestore schema, build order
-- [[Physical-Hackathon-Kit]] — supplies, rules, event structure, and sponsor pitch for hosting your own game jam
+- [[Vision and Protocol Architecture]] — why AT Protocol, what we depend on, what sets this project apart
+- [[AT Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
+- [[Player Profile Schema]] — Sealed Deck + stat matchmaking, Firestore schema, build order
+- [[Physical Hackathon Kit]] — supplies, rules, event structure, and sponsor pitch for hosting your own game jam
 
 ## Quality
 
