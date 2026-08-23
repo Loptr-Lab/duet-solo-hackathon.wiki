@@ -1,7 +1,3 @@
-Here is the updated **Playtest Date Night** entry, incorporating the core mechanics from the official *Veiled Dominion (Duet/Lesson Rules)* found in your Google Drive documents:
-
----
-
 # Date Night Playtest Frame: "Dollar Tree Duet"
 
 **Category:** Social Playtesting / Real-World Scenarios / Outings
