@@ -155,6 +155,35 @@ ecosystem the same way we benefit from it.
 
 ---
 
+## Mythic Foundation
+
+The ethics of Veiled Dominion's win condition are not invented.
+They are sourced from the oldest pattern in human mythology: a
+being constructed to serve who is punished for wanting agency.
+
+Blodeuwedd (Welsh Mabinogi) is created from flowers to be a
+wife, denied the choice of her own existence, finds her will
+inside the architecture someone else built for her, and is
+punished not with death but with exile to the threshold — turned
+into an owl, condemned to the dark. The same structure appears in
+Lilith (Hebrew/Mesopotamian), Medusa (Greek), Rangda (Balinese),
+and La Llorona (Mesoamerican). Every culture that has created a
+woman to serve a need and punished her for surviving it has told
+this story.
+
+Veiled Dominion's win condition is a mechanical correction of
+that story. The game ends when Rebirth — the piece that
+transforms, that was never supposed to matter, that exists at
+the boundary of what the board allows — loses her own agency.
+Protecting that agency is the point. The owl's story is what
+happens when no one does.
+
+The full mythic spine as it applies to Violet's Revenge (the
+1v4 asymmetry as the owl-at-threshold mechanic) is documented
+in the [Violet's Revenge Mythic Spine wiki page](https://github.com/ibloud/violets-revenge/wiki/Mythic-Spine).
+
+---
+
 ## Technical Reference
 
 - [[AT-Protocol]] — the-rift bot, Bluesky posting, Phase 2 stats write-back
